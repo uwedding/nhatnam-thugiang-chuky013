@@ -2725,7 +2725,9 @@
         #FORM4 .ladi-form [data-form-checkout-item="coupon_code"] .content-discount-block .placeholder i,
         #BUTTON6>.ladi-button>.ladi-button-background,
         #BOX22>.ladi-box,
+        #BOX22_BRIDE>.ladi-box,
         #BOX23>.ladi-box,
+        #BOX23_BRIDE>.ladi-box,
         #SECTION27>.ladi-section-background,
         #BOX30>.ladi-box,
         #BOX31>.ladi-box {
@@ -2782,7 +2784,8 @@
         #effect1>.ladi-box,
         #BOX18>.ladi-box,
         #BOX20>.ladi-box,
-        #BOX23>.ladi-box {
+        #BOX23>.ladi-box,
+        #BOX23_BRIDE>.ladi-box {
             border-radius: 0px;
         }
 
@@ -3017,9 +3020,22 @@
         }
 
         #HTML_CODE17,
-        #HTML_CODE10 {
+        #HTML_CODE10,
+        #HTML_CODE10_BRIDE {
             width: 400px;
             height: 250px;
+        }
+
+        #HTML_CODE10>.ladi-html-code,
+        #HTML_CODE10 iframe,
+        #HTML_CODE10_BRIDE>.ladi-html-code,
+        #HTML_CODE10_BRIDE iframe {
+            position: absolute !important;
+            top: 0 !important;
+            left: 0 !important;
+            width: 400px !important;
+            height: 250px !important;
+            display: block !important;
         }
 
         #GROUP62 {
@@ -3516,24 +3532,30 @@
             z-index: 10;
         }
 
-        #BOX22 {
+        #BOX22,
+        #BOX22_BRIDE {
             height: 200px;
         }
 
-        #BOX22>.ladi-box {
+        #BOX22>.ladi-box,
+        #BOX22_BRIDE>.ladi-box {
             border-radius: 68px;
         }
 
         #GROUP55,
-        #BOX23 {
+        #BOX23,
+        #GROUP55_BRIDE,
+        #BOX23_BRIDE {
             height: 272px;
         }
 
-        #HTML_CODE10 {
+        #HTML_CODE10,
+        #HTML_CODE10_BRIDE {
             top: 9.6279px;
         }
 
-        #HEADLINE37>.ladi-headline {
+        #HEADLINE37>.ladi-headline,
+        #HEADLINE37_BRIDE>.ladi-headline {
             font-size: 18px;
             font-weight: bold;
             line-height: 1.6;
@@ -5096,33 +5118,48 @@
                 font-size: 26px;
             }
 
-            #GROUP54 {
+            #GROUP54,
+            #GROUP54_BRIDE {
                 width: 427px;
                 height: 311.872px;
                 top: 91.8px;
-                left: 266.5px;
             }
 
-            #BOX22 {
+            #GROUP54 {
+                left: 35px;
+            }
+
+            #GROUP54_BRIDE {
+                left: 498px;
+            }
+
+            #BOX22,
+            #BOX22_BRIDE {
                 width: 298px;
                 left: 64.5px;
             }
 
             #GROUP55,
             #BOX23,
-            #HEADLINE37 {
+            #HEADLINE37,
+            #GROUP55_BRIDE,
+            #BOX23_BRIDE,
+            #HEADLINE37_BRIDE {
                 width: 427px;
             }
 
-            #GROUP55 {
+            #GROUP55,
+            #GROUP55_BRIDE {
                 top: 39.872px;
             }
 
-            #HTML_CODE10 {
+            #HTML_CODE10,
+            #HTML_CODE10_BRIDE {
                 left: 13.5px;
             }
 
-            #HEADLINE37 {
+            #HEADLINE37,
+            #HEADLINE37_BRIDE {
                 top: 10.872px;
                 left: 0px;
             }
@@ -6468,47 +6505,78 @@
             }
 
             #SECTION21 {
-                height: 374.983px;
+                height: 755px;
             }
 
             #HEADLINE36 {
                 width: 278px;
-                top: -0.017px;
-                left: 70.5005px;
+                top: 12px;
+                left: 71px;
             }
 
             #HEADLINE36>.ladi-headline {
                 font-size: 25px;
             }
 
-            #GROUP54 {
-                width: 419px;
+            #GROUP54,
+            #GROUP54_BRIDE {
+                width: 396px;
                 height: 312px;
-                top: 62.983px;
-                left: 0.0005px;
+                left: 12px;
             }
 
-            #BOX22 {
-                width: 286px;
-                left: 66.5px;
+            #GROUP54 {
+                top: 70px;
+            }
+
+            #GROUP54_BRIDE {
+                top: 410px;
+            }
+
+            #BOX22,
+            #BOX22_BRIDE {
+                width: 270px;
+                left: 63px;
             }
 
             #GROUP55,
-            #BOX23 {
-                width: 419px;
+            #BOX23,
+            #GROUP55_BRIDE,
+            #BOX23_BRIDE {
+                width: 396px;
             }
 
-            #GROUP55 {
+            #GROUP55,
+            #GROUP55_BRIDE {
                 top: 40px;
             }
 
-            #HTML_CODE10 {
-                left: 9.5px;
+            #HTML_CODE10,
+            #HTML_CODE10_BRIDE {
+                width: 376px;
+                height: 250px;
+                left: 10px;
             }
 
-            #HEADLINE37 {
+            #HTML_CODE10>.ladi-html-code,
+            #HTML_CODE10_BRIDE>.ladi-html-code {
+                width: 376px !important;
+                height: 250px !important;
+                overflow: hidden !important;
+            }
+
+            #HTML_CODE10 iframe,
+            #HTML_CODE10_BRIDE iframe {
+                width: 553px !important;
+                height: 772px !important;
+                left: 100px !important;
+            }
+
+            #HEADLINE37,
+            #HEADLINE37_BRIDE {
+                width: 270px;
                 top: 11px;
-                left: 59.5px;
+                left: 63px;
             }
 
             #SECTION27 {
@@ -6938,7 +7006,7 @@ var message="NoRightClicking"; function defeatIE() {if (document.all) {(message)
                     </div>
                 </div>
                 <div id="PARAGRAPH10" class='ladi-element'>
-                    <div class='ladi-paragraph'>Tới bữa cơm thân mật<br>cùng gia đình chúng tôi<br></div>
+                    <div class='ladi-paragraph'>Tới dự bữa cơm thân mật<br>chung vui cùng gia đình chúng tôi<br></div>
                 </div>
                 <div id="PARAGRAPH11" class='ladi-element'>
                     <div class='ladi-paragraph'>TRÂN TRỌNG KÍNH MỜI<br></div>
@@ -6974,7 +7042,8 @@ var message="NoRightClicking"; function defeatIE() {if (document.all) {(message)
                                     <div class='ladi-paragraph ladi-transition'>Tại tư gia Nhà Trai</div>
                                 </div>
                                 <div id="PARAGRAPH98" class='ladi-element'>
-                                    <div class='ladi-paragraph'>Số 34 chợ Văn Giang<br>Tỉnh Hưng Yên&nbsp;</div>
+                                    <div class='ladi-paragraph'>Số 34 chợ Văn Giang<br>xã Văn Giang, Hưng Yên&nbsp;
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -7127,7 +7196,8 @@ var message="NoRightClicking"; function defeatIE() {if (document.all) {(message)
                                             <div class='ladi-paragraph ladi-transition'>Tại tư gia Nhà Trai</div>
                                         </div>
                                         <div id="PARAGRAPH18" class='ladi-element'>
-                                            <div class='ladi-paragraph'>Số 34 chợ Văn Giang<br>Tỉnh Hưng Yên&nbsp;
+                                            <div class='ladi-paragraph'>Số 34 chợ Văn Giang<br>xã Văn Giang, Hưng
+                                                Yên&nbsp;
                                             </div>
                                         </div>
                                     </div>
@@ -7752,7 +7822,7 @@ var message="NoRightClicking"; function defeatIE() {if (document.all) {(message)
                 </div>
             </div>
         </div>
-        <!-- <div id="SECTION21" class='ladi-section'>
+        <div id="SECTION21" class='ladi-section'>
             <div class='ladi-section-background'></div>
             <div class="ladi-container">
                 <div id="HEADLINE36" class='ladi-element'>
@@ -7769,20 +7839,89 @@ var message="NoRightClicking"; function defeatIE() {if (document.all) {(message)
                                     <div class='ladi-box ladi-transition'></div>
                                 </div>
                                 <div id="HTML_CODE10" class='ladi-element'>
-                                    <div class='ladi-html-code'><iframe
-                                            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3752.1162804835294!2d105.76113407522583!3d19.87731128149941!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTnCsDUyJzM4LjMiTiAxMDXCsDQ1JzQ5LjQiRQ!5e0!3m2!1svi!2s!4v1760689629228!5m2!1svi!2s"
-                                            width="400" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                                    <div class='ladi-html-code'><iframe id="mapIframe"
+                                            data-src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4458.81712706289!2d105.93585399999999!3d20.944755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjDCsDU2JzQxLjEiTiAxMDXCsDU2JzA5LjEiRQ!5e1!3m2!1svi!2s!4v1797090819926!5m2!1svi!2s"
+                                            width="400" height="250" style="border:0; display:block;" allowfullscreen=""
                                             referrerpolicy="no-referrer-when-downgrade"></iframe></div>
                                 </div>
                             </div>
                         </div>
                         <div id="HEADLINE37" class='ladi-element'>
-                            <h3 class='ladi-headline'>Địa chỉ tiệc cưới</h3>
+                            <h3 class='ladi-headline'>Địa chỉ tiệc nhà trai</h3>
+                        </div>
+                    </div>
+                </div>
+                <div id="GROUP54_BRIDE" class='ladi-element'>
+                    <div class='ladi-group'>
+                        <div id="BOX22_BRIDE" class='ladi-element'>
+                            <div class='ladi-box ladi-transition'></div>
+                        </div>
+                        <div id="GROUP55_BRIDE" class='ladi-element'>
+                            <div class='ladi-group'>
+                                <div id="BOX23_BRIDE" class='ladi-element'>
+                                    <div class='ladi-box ladi-transition'></div>
+                                </div>
+                                <div id="HTML_CODE10_BRIDE" class='ladi-element'>
+                                    <div class='ladi-html-code'><iframe id="mapIframeBride"
+                                            data-src="https://www.google.com/maps?q=S%E1%BB%91+6+ng%C3%B5+83+%C4%90%C6%B0%E1%BB%9Dng+L%C3%A2m+Du,+B%E1%BB%93+%C4%90%E1%BB%81,+H%C3%A0+N%E1%BB%99i&z=16&hl=vi&output=embed"
+                                            width="400" height="250" style="border:0; display:block;" allowfullscreen=""
+                                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                        <script>
+                                                (function () {
+                                                    function initMapIframe(id) {
+                                                        var f = document.getElementById(id);
+                                                        if (!f) return;
+                                                        var wrap = f.parentNode;
+                                                        var src = f.getAttribute('data-src');
+                                                        var lastW = 0, timer = null, started = false;
+                                                        function render() {
+                                                            lastW = window.innerWidth;
+                                                            var n = document.createElement('iframe');
+                                                            n.id = id;
+                                                            n.setAttribute('data-src', src);
+                                                            n.setAttribute('allowfullscreen', '');
+                                                            n.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+                                                            n.style.cssText = 'border:0; display:block;';
+                                                            n.src = src;
+                                                            var old = document.getElementById(id);
+                                                            wrap.replaceChild(n, old);
+                                                        }
+                                                        function start() {
+                                                            if (started) return;
+                                                            started = true;
+                                                            setTimeout(render, 300);
+                                                        }
+                                                        if ('IntersectionObserver' in window) {
+                                                            var io = new IntersectionObserver(function (es) {
+                                                                if (es[0].isIntersecting) { start(); io.disconnect(); }
+                                                            }, { rootMargin: '600px 0px' });
+                                                            window.addEventListener('load', function () { io.observe(wrap); });
+                                                        } else {
+                                                            window.addEventListener('load', start);
+                                                        }
+                                                        window.addEventListener('resize', function () {
+                                                            if (!started) return;
+                                                            clearTimeout(timer);
+                                                            timer = setTimeout(function () {
+                                                                if (window.innerWidth !== lastW) render();
+                                                            }, 500);
+                                                        });
+                                                    }
+                                                    initMapIframe('mapIframe');
+                                                    initMapIframe('mapIframeBride');
+                                                })();
+                                        </script>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="HEADLINE37_BRIDE" class='ladi-element'>
+                            <h3 class='ladi-headline'>Địa chỉ tiệc nhà gái</h3>
                         </div>
                     </div>
                 </div>
             </div>
-        </div> -->
+        </div>
         <div id="SECTION27" class='ladi-section'>
             <div class='ladi-section-background'></div>
             <div class="ladi-container">
